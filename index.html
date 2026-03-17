@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio del Terror - Sara</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&family=Oswald:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Fog Effect Layers (Neblina) -->
+    <div class="fog-container">
+        <div class="fog-img"></div>
+        <div class="fog-img fog-img-2"></div>
+    </div>
+    <!-- Navbar Navigation -->
+    <nav class="navbar">
+        <div class="brand-container">
+            <img class="yo" src="yo.png" alt="XIOMARA">
+            <div class="logo-sara">XIOMARA</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">La Entidad</a></li>
+            <li><a href="#gallery">Galería de Horrores</a></li>
+            <li><a href="#invocation">Invocación</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header / Hero -->
+    <header id="inicio" class="hero">
+        <img class="arboles" src="arboles.png" alt="">
+        <h1 class="glitch" data-text="Mi Portafolio">Mi Portafolio</h1>
+        <a href="#gallery" class="hero-btn">Adéntrate en mis misteriosas creaciones...</a>
+    </header>
+
+    <main>
+        <!-- Sección Sobre Mí (La Entidad) -->
+        <section id="sobre-mi" class="about-section">
+            <div class="about-content">
+                <img class="yofoto" src="yofoto.png" alt="SARA XIOMARA">
+                <div class="about-text">
+                    <p>¡Hola! Soy SARA XIOMARA CHACÓN BARRERA, soy estudiante del Sena en Desarrollo de Medios Gráficos Visuales. Me apasiona ilustrar y
+                        diseñar, crear piezas con mi estilo y que se vean atractivas para las personas. Me encuentro en
+                        constante aprendizaje y desafíos que impulsen mi crecimiento profesional.</p>
+                    <p>Tengo más ilustraciones en mi cuenta de Instagram principalmente hago concursos de Inktober,
+                        elijo 1 o 2 listas al azar. Me ayuda mucho a seguir practicando mis ilustraciones y diseño.</p>
+
+                    <div class="contact-links">
+                        <a href="https://wa.me/573213757714" class="contact-item"><span>📞</span> +57321 3757714</a>
+                        <a href="mailto:saritaxiomara18@gmail.com" class="contact-item" id="copy-email">
+                            <span>✉️</span> saritaxiomara18@gmail.com
+                            <span class="copy-tooltip" id="tooltip-email">¡Copiado!</span>
+                        </a>
+                        <a href="https://www.instagram.com/saraxiomarapwq?utm_source=qr&igsh=MTR6Z21tYTBuazVrMA=="
+                            target="_blank" class="contact-item"><span>📸</span>
+                            @saraxiomarapwq</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería de Horrores (Coverflow con 8 Elementos) -->
+        <section id="gallery" class="gallery-section">
+            <h2 class="gallery-title">Galería de Horrores</h2>
+
+            <div class="coverflow-container">
+                <button class="nav-btn prev-btn" id="coverPrev">&#10094;</button>
+
+                <div class="coverflow-slider">
+                    <!-- Element 1 -->
+                    <div class="coverflow-item active" onclick="toggleDetails(this)">
+                        <img src="granodeoro.png" alt="Horror 1">
+                        <div class="coverflow-overlay hidden">
+                            <h3>BRANDING</h3>
+                        </div>
+                    </div>
+                    <!-- Element 2 -->
+                    <div class="coverflow-item next" onclick="toggleDetails(this)">
+                        <img src="paciente.png"
+                            alt="Horror 2">
+                        <div class="coverflow-overlay hidden">
+                            <h3>BRANDING</h3>
+                        </div>
+                    </div>
+                    <!-- Element 3 -->
+                    <div class="coverflow-item" onclick="toggleDetails(this)">
+                        <img src="empaque.png"
+                            alt="Horror 3">
+                        <div class="coverflow-overlay hidden">
+                            <h3>PACKAGING</h3>
+                        </div>
+                    </div>
+                    <!-- Element 4 -->
+                    <div class="coverflow-item" onclick="toggleDetails(this)">
+                        <img src="tipografia.png"
+                            alt="Horror 4">
+                        <div class="coverflow-overlay hidden">
+                            <h3>TIPOGRAFÍA</h3>
+                        </div>
+                    </div>
+                    <!-- Element 5 -->
+                    <div class="coverflow-item" onclick="toggleDetails(this)">
+                        <img src="nutria.png"
+                            alt="Horror 5">
+                        <div class="coverflow-overlay hidden">
+                            <h3>TIPOGRAFÍA</h3>
+                        </div>
+                    </div>
+                    <!-- Element 6 -->
+                    <div class="coverflow-item" onclick="toggleDetails(this)">
+                        <img src="iluctracion.png"
+                            alt="Horror 6">
+                        <div class="coverflow-overlay hidden">
+                            <h3>ILUSTRACIÓN</h3>
+                        </div>
+                    </div>
+                    <!-- Element 7 (Nuevo) -->
+                    <div class="coverflow-item" onclick="toggleDetails(this)">
+                        <img src="editorial.png"
+                            alt="Horror 7">
+                        <div class="coverflow-overlay hidden">
+                            <h3>EDITORIAL</h3>
+                        </div>
+                    </div>
+                    <!-- Element 8 (Nuevo) -->
+                    <div class="coverflow-item prev" onclick="toggleDetails(this)">
+                        <img src="fotografia.png"
+                            alt="Horror 8">
+                        <div class="coverflow-overlay hidden">
+                            <h3>FOTOGRAFÍA</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="nav-btn next-btn" id="coverNext">&#10095;</button>
+            </div>
+
+            <div class="coverflow-dots">
+                <!-- Se llenan por JS (8 puntos ahora) -->
+            </div>
+        </section>
+
+        <!-- Sección de Invocación al final -->
+        <section id="invocation" class="invocation-section">
+            <div class="pentagram-container">
+                <h2>Haz tu invocación</h2>
+                <form id="invocation-form">
+                    <input type="text" id="inv-name" placeholder="Tu Nombre..." required>
+                    <input type="email" id="inv-email" placeholder="Tu Correo de Sacrificio..." required>
+                    <textarea id="inv-words" rows="4" placeholder="Tus últimas palabras..." required></textarea>
+                    <button type="submit" id="invoke-btn" class="blood-btn">Invocar</button>
+                </form>
+            </div>
+            <div id="scare-box" class="hidden">
+                <p id="scare-text">¡Han despertado!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Entidad Desconocida. Todos los derechos condenados.</p>
+    </footer>
+
+    <!-- Audio Element for Scream -->
+    <audio id="scream-audio" preload="auto">
+        <source src="https://www.myinstants.com/media/sounds/scream_1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Lightbox for Enlarged Images -->
+    <div id="image-lightbox" class="lightbox hidden">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" src="" alt="Enlarged view">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
